@@ -51,6 +51,13 @@ hl.window_rule({
 	float = true,
 	pin = true,
 })
+
+hl.window_rule({
+	match = { class = "com.github.th-ch.youtube-music" },
+	float = true,
+	size = { 1280, 920 },
+	center = true,
+})
 -- hl.window_rule({
 -- 	match = { initial_title = "as_preview" },
 -- 	float = true,

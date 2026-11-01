@@ -43,7 +43,7 @@ autoload -Uz compinit && compinit
 
 zinit cdreplay -q
 
-eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/simplemonokay.omp.json)"
+eval "$(oh-my-posh init zsh --config $HOME/.config/oh-my-posh/simplemonokay.omp.json)"
 
 # list-colors
 # source /usr/share/LS_COLORS/dircolors.sh
