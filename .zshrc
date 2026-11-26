@@ -93,3 +93,7 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
 	command rm -f -- "$tmp"
 }
+
+
+# filen-cli
+PATH=$PATH:~/.filen-cli/bin

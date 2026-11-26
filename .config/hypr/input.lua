@@ -22,6 +22,13 @@ hl.gesture({
 	action = "workspace",
 })
 
+hl.gesture({
+	fingers = 2,
+	direction = "pinch",
+	action = "cursor_zoom",
+	zoom_level = 2,
+})
+
 -- Example per-device config
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
 hl.device({
